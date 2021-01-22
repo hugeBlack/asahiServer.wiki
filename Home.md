@@ -1,0 +1,1 @@
+本wiki将介绍AsahiServer的所有指令
