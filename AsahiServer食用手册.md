@@ -13,7 +13,7 @@
 * !!deop <qq号> (需要管理员权限) 剥夺管理员权限
 * !!status 查看AsahiServer的运行状况
 * !!echo <消息> 复读消息
-* !!reload (需要管理员权限) 立即重载appData.js文件
+* !!reload (需要管理员权限) 立即重载appData.json文件
 * !!app <app名称> [子指令] [参数...] 使用App功能，请参考下文
 
 ## App指令和功能：
